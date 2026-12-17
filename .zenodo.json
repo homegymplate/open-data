@@ -1,0 +1,23 @@
+{
+  "title": "Home Gym Plate open data",
+  "upload_type": "dataset",
+  "description": "<p>Open CC BY 4.0 tables behind Home Gym Plate's guides. Every figure names the page it was read on. The canonical, latest copy of each table lives on its page:</p><ul><li><a href=\"https://homegymplate.com/exercise-bikes/exercise-bike-app-memberships-compared/\">Exercise bike app memberships, 13 plans</a></li></ul>",
+  "creators": [
+    {
+      "name": "Home Gym Plate"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "open data",
+    "United States"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://homegymplate.com/exercise-bikes/exercise-bike-app-memberships-compared/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    }
+  ]
+}
